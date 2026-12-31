@@ -1,6 +1,6 @@
 name: sttts
 options:
-  bundleIdPrefix: com.chiachang_su
+  bundleIdPrefix: com.chiachangsu
   deploymentTarget:
     macOS: "26.0"
     iOS: "26.0"
